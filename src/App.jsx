@@ -56,7 +56,7 @@ function App() {
           type="text"
           name="username"
           aria-label="GitHub username"
-          placeholder="e.g. torvalds, gaearon, octocat"
+          placeholder="e.g. torvalds, gaearon, Sushil09kp"
           value={username}
           onChange={(e) => setUsername(e.target.value)}
         />
@@ -68,7 +68,7 @@ function App() {
       {loading && <p className="hint">Loading...</p>}
       {error && <p className="error">{error}</p>}
       {!loading && !error && !user && (
-        <p className="hint">{'No user yet. Try searching for "octocat".'}</p>
+        <p className="hint">{'No user yet. Try searching for "Sushil09kp".'}</p>
       )}
 
       {user && (
